@@ -1,0 +1,36 @@
+{
+  "name": "iron-sway",
+  "version": "0.1.0",
+  "description": "Physics-driven browser robot cage fighter",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "balance": "tsx scripts/balance.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/16JoeTheCoder/steelboxers.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/16JoeTheCoder/steelboxers/issues"
+  },
+  "homepage": "https://github.com/16JoeTheCoder/steelboxers#readme",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.2"
+  }
+}

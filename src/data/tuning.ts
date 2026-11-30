@@ -1,0 +1,18 @@
+export const tuning = {
+  fixedStep: 1 / 120,
+  frameClamp: 0.1,
+  attackBuffer: 0.15,
+  hitCooldown: 0.3,
+  hitStopMax: 0.09,
+  stabilityRegenDelay: 1,
+  knockdown: { min: 1.2, max: 2.5, immunity: 1.5 },
+  cageRadius: 11,
+  roundSeconds: 120,
+  hipSpring: { kp: 900, kd: 160 },
+  uprightPD: { kp: 140, kd: 18 },
+  movement: { kp: 520, kd: 90, maxAcceleration: 14 },
+  attackWindow: 0.2,
+  tackleCooldown: 0.8,
+  swingLimit: 1.1,
+  torqueLimit: 240,
+};
